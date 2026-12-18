@@ -2,6 +2,12 @@
   <img src="assets/cover.png" alt="Human Motion Tracking — ELG5163 Machine Vision" width="100%">
 </p>
 
+<p align="center">
+  <img src="assets/tracker-comparison.gif" alt="Five trackers follow a cyclist in Scale.mp4. The original video is at top left. Amber boxes show KLT, Mean Shift and Template Matching. Teal boxes show the two improved trackers." width="100%">
+  <br>
+  <em>All five trackers start from the same box in Scale.mp4. Amber shows the three baselines and teal shows the two improved trackers.</em>
+</p>
+
 # Human Motion Tracking
 
 **ELG5163 · Machine Vision · University of Ottawa**
