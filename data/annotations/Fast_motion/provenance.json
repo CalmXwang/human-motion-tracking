@@ -1,0 +1,16 @@
+{
+  "source": "Assistant visual estimates from decoded video contact sheets",
+  "validation": "DRAFT: not independently human-validated",
+  "target": "Child in yellow; black/red costume character is excluded.",
+  "convention": "Person extent including inferred partially occluded body; clipped to image boundary. Existing user's initial ROI retained for Normal_motion.",
+  "notes": "",
+  "frame_numbers": [
+    0,
+    19,
+    37,
+    56,
+    75,
+    93,
+    112
+  ]
+}

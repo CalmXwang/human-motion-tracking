@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+.local-only/
+.archive/
+tmp/
+data/results/
+*.log
+.DS_Store
+Thumbs.db
+human-motion-tracking-submission.zip

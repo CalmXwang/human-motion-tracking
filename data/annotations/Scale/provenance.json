@@ -1,0 +1,16 @@
+{
+  "source": "Assistant visual estimates from decoded video contact sheets",
+  "validation": "DRAFT: not independently human-validated",
+  "target": "Cyclist in bright green; box covers the person, excluding bicycle wheels.",
+  "convention": "Person extent including inferred partially occluded body; clipped to image boundary. Existing user's initial ROI retained for Normal_motion.",
+  "notes": "Fast direction change and pose change accompany scale variation, so effects are confounded.",
+  "frame_numbers": [
+    0,
+    24,
+    47,
+    70,
+    94,
+    118,
+    141
+  ]
+}

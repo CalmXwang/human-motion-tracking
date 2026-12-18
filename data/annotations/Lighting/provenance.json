@@ -1,0 +1,16 @@
+{
+  "source": "Assistant visual estimates from decoded video contact sheets",
+  "validation": "DRAFT: not independently human-validated",
+  "target": "Person with glasses and checked yellow shirt; visible head/torso extent, clipped to image bottom.",
+  "convention": "Person extent including inferred partially occluded body; clipped to image boundary. Existing user's initial ROI retained for Normal_motion.",
+  "notes": "",
+  "frame_numbers": [
+    0,
+    55,
+    110,
+    165,
+    220,
+    275,
+    330
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "Assistant visual estimates from decoded video contact sheets",
+  "validation": "DRAFT: not independently human-validated",
+  "target": "Foreground walking man in dark sweater and blue trousers, initially near image center/right; ignore seated people.",
+  "convention": "Person extent including inferred partially occluded body; clipped to image boundary. Existing user's initial ROI retained for Normal_motion.",
+  "notes": "",
+  "frame_numbers": [
+    0,
+    83,
+    167,
+    250,
+    333,
+    417,
+    500
+  ]
+}

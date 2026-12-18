@@ -1,0 +1,14 @@
+{
+  "source": "Assistant visual estimates from decoded video contact sheets",
+  "validation": "DRAFT: not independently human-validated",
+  "target": "Moving person in dark top and gray trousers, initially near upper center/right; exclude the other participant.",
+  "convention": "Person extent including inferred partially occluded body; clipped to image boundary. Existing user's initial ROI retained for Normal_motion.",
+  "notes": "Frames 155 and 186 excluded: selected person is not confidently localizable after exiting/occlusion. Evaluation ends at 124.",
+  "frame_numbers": [
+    0,
+    31,
+    62,
+    93,
+    124
+  ]
+}

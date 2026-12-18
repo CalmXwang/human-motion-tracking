@@ -1,0 +1,14 @@
+{
+  "source": "Assistant visual estimates from decoded video contact sheets",
+  "validation": "DRAFT: not independently human-validated",
+  "target": "First clearly visible walking woman in blue top/cardigan, not later walkers.",
+  "convention": "Person extent including inferred partially occluded body; clipped to image boundary. Existing user's initial ROI retained for Normal_motion.",
+  "notes": "No person in source frame 0. Initialize at 90, evaluate only same person's 100-130 segment. Legs clipped at image bottom. This is a delayed-initialization exception to proposal; trim source to this segment for a literal first-frame protocol.",
+  "frame_numbers": [
+    90,
+    100,
+    110,
+    120,
+    130
+  ]
+}

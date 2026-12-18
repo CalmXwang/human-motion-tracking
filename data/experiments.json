@@ -1,0 +1,13 @@
+{
+  "note": "Conditions are provisional assignments from filenames. Verify actual content before final analysis. Fight_RunAway1 is exploratory rapid motion.",
+  "videos": [
+    {"video": "normal.mp4", "condition": "normal_motion"},
+    {"video": "Normal_motion.mp4", "condition": "normal_motion"},
+    {"video": "Normalmotion.mp4", "condition": "normal_motion"},
+    {"video": "Fast_motion.mp4", "condition": "rapid_motion"},
+    {"video": "Fight_RunAway1.mp4", "condition": "rapid_motion"},
+    {"video": "Scale.mp4", "condition": "scale_variation"},
+    {"video": "Lighting.mp4", "condition": "lighting_changes"},
+    {"video": "Occlusion.mp4", "condition": "partial_occlusion"}
+  ]
+}
