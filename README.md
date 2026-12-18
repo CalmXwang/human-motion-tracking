@@ -14,9 +14,9 @@
 
 Classical single-person tracking with Python and OpenCV. This course project compares KLT optical flow, Mean Shift, and template matching with two improved trackers on eight video clips. The clips cover normal and rapid motion, scale variation, lighting changes, and partial occlusion.
 
-[Quick start](#quick-start) · [Methods](#methods) · [Evaluation](#evaluation) · [Project report](output/pdf/project_report.pdf)
+[Quick start](#quick-start) · [Methods](#methods) · [Evaluation](#evaluation) · [Tests](#tests)
 
-All eight videos, saved target boxes, reference annotations, and the report are included. No pretrained model or separate video download is needed.
+The repository includes all eight videos, saved target boxes, and reference annotations. No pretrained model or separate video download is needed.
 
 ## Methods
 
@@ -28,7 +28,7 @@ All eight videos, saved target boxes, reference annotations, and the report are 
 | Improved Mean Shift | Combines a correlation-filter guide with bounded appearance-based position refinement |
 | Improved Template | Uses an online correlation filter with HOG, intensity, and Lab features |
 
-The improved methods are hybrid/adaptive implementations; they extend the baseline methods substantially. See [the source](src/) and [report](output/pdf/project_report.pdf) for details.
+Both improved trackers use the same [correlation filter](src/correlation_guide.py). [Improved Mean Shift](src/improved_mean_shift.py) also uses the target's appearance to refine its position.
 
 ## Quick start
 
@@ -106,7 +106,7 @@ For a headless execution check of the five-tracker viewer:
 
 ```text
 human-motion-tracking/
-├── assets/                  # README cover
+├── assets/                  # README cover and tracker comparison GIF
 ├── src/                     # Trackers, viewers, annotation and evaluation tools
 ├── tests/                   # Synthetic correctness tests
 ├── data/
@@ -114,11 +114,10 @@ human-motion-tracking/
 │   ├── annotations/         # Reference labels, initial boxes and provenance
 │   ├── experiments.json     # Video list and condition assignments
 │   └── initial_box.json     # Default saved target selection
-├── output/pdf/              # Project report
 ├── requirements.txt
 └── run_demo.bat             # Windows setup and demo launcher
 ```
 
-Generated results, virtual environments, caches, and local working files are excluded from version control. The report is a completed course artifact; historical `build_report.py` and `export_report_pdf.py` commands mentioned in it refer to scripts absent from this source tree.
+Generated results, virtual environments, caches, and local working files are excluded from version control.
 
 The cover is an AI-generated conceptual illustration, not an experimental tracking result. Included course materials and video clips retain their respective ownership; no third-party license is implied.

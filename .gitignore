@@ -11,6 +11,7 @@ __pycache__/
 .archive/
 tmp/
 data/results/
+/output/
 *.log
 .DS_Store
 Thumbs.db
